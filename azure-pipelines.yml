@@ -424,6 +424,10 @@ stages:
           OSM_REGION: 'spain'
           PBF_URL: 'https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf'
           COUNTRY_CODE: 'ES'
+        svalbard-janmayen:
+          OSM_REGION: 'svalbard-janmayen'
+          PBF_URL: 'https://download.geofabrik.de/europe/norway/svalbard-janmayen/svalbard-janmayen-latest.osm.pbf'
+          COUNTRY_CODE: 'SJ'
         sweden:
           OSM_REGION: 'sweden'
           PBF_URL: 'https://download.geofabrik.de/europe/sweden/sweden-latest.osm.pbf'
@@ -1013,6 +1017,10 @@ stages:
           OSM_REGION: 'turks-and-caicos-islands'
           PBF_URL: ''
           COUNTRY_CODE: 'TC'
+        bonaire-sint-eustatius-saba:
+          OSM_REGION: 'bonaire-sint-eustatius-saba'
+          PBF_URL: ''
+          COUNTRY_CODE: 'BQ'
         nicaragua:
           OSM_REGION: 'nicaragua'
           PBF_URL: 'https://download.geofabrik.de/central-america/nicaragua/nicaragua-latest.osm.pbf'
@@ -1025,6 +1033,14 @@ stages:
           OSM_REGION: 'canada'
           PBF_URL: 'https://download.geofabrik.de/north-america/canada/canada-latest.osm.pbf'
           COUNTRY_CODE: 'CA'
+        bermuda:
+          OSM_REGION: 'bermuda'
+          PBF_URL: 'https://download.geofabrik.de/europe/united-kingdom/bermuda/bermuda-latest.osm.pbf'
+          COUNTRY_CODE: 'BM'
+        saint-pierre-et-miquelon:
+          OSM_REGION: 'saint-pierre-et-miquelon'
+          PBF_URL: ''
+          COUNTRY_CODE: 'PM'
         greenland:
           OSM_REGION: 'greenland'
           PBF_URL: 'https://download.geofabrik.de/north-america/greenland/greenland-latest.osm.pbf'
@@ -1065,6 +1081,10 @@ stages:
           OSM_REGION: 'ecuador'
           PBF_URL: 'https://download.geofabrik.de/south-america/ecuador/ecuador-latest.osm.pbf'
           COUNTRY_CODE: 'EC'
+        falklands:
+          OSM_REGION: 'falklands'
+          PBF_URL: 'https://download.geofabrik.de/europe/united-kingdom/falklands/falklands-latest.osm.pbf'
+          COUNTRY_CODE: 'FK'
         guyana:
           OSM_REGION: 'guyana'
           PBF_URL: 'https://download.geofabrik.de/south-america/guyana/guyana-latest.osm.pbf'

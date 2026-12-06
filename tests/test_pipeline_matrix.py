@@ -42,6 +42,8 @@ DERIVED_COMPOSITE_REGIONS = frozenset({
     "british-virgin-islands",
     "anguilla",
     "montserrat",
+    "bonaire-sint-eustatius-saba",
+    "saint-pierre-et-miquelon",
 })
 
 
@@ -54,7 +56,7 @@ class TestPipelineMatrix(unittest.TestCase):
 
     def test_touchstones_and_matrix_have_no_duplicate_regions(self):
         regions = [reg for reg, _, _ in self.triples]
-        self.assertGreaterEqual(len(regions), 220)
+        self.assertGreaterEqual(len(regions), 225)
         self.assertEqual(
             len(regions),
             len(set(regions)),
