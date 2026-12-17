@@ -318,7 +318,14 @@ INSERT INTO test_cases (test_id, expected_category, "natural") VALUES
     ('TC109-Natural-Spring', 'water_feature', 'spring'),
     ('TC110-Natural-Waterfall', 'waterfall', 'waterfall'),
     ('TC111-Natural-Cliff', 'land_feature', 'cliff'),
-    ('TC111b-Natural-Gorge', 'canyon', 'gorge');
+    ('TC111b-Natural-Gorge', 'canyon', 'gorge'),
+    ('TC111c-Natural-MountainRange', 'mountain_range', 'mountain_range'),
+    ('TC111d-Natural-Ridge', 'ridge', 'ridge'),
+    ('TC111e-Natural-Saddle', 'saddle', 'saddle'),
+    ('TC111f-Natural-Hill', 'hill', 'hill'),
+    ('TC111g-Natural-Strait', 'strait', 'strait'),
+    ('TC111h-Natural-Archipelago', 'archipelago', 'archipelago'),
+    ('TC111i-Natural-Reef', 'reef', 'reef');
 
 INSERT INTO test_cases (test_id, expected_category, historic) VALUES
     ('TC112-Historic-Monument', 'monument', 'monument'),
@@ -660,6 +667,26 @@ UNION ALL
 SELECT 416 AS id, tags_of('{"natural":"rock"}') AS props, FALSE AS should_pass -- Unnamed rock
 UNION ALL
 SELECT 417 AS id, tags_of('{"natural":"spring"}') AS props, FALSE AS should_pass -- Unnamed spring
+UNION ALL
+SELECT 4171 AS id, tags_of('{"natural":"mountain_range","name":"Rondane"}') AS props, TRUE AS should_pass -- Named mountain range without wikidata/wikipedia
+UNION ALL
+SELECT 4172 AS id, tags_of('{"natural":"mountain_range"}') AS props, FALSE AS should_pass -- Unnamed mountain range
+UNION ALL
+SELECT 4173 AS id, tags_of('{"natural":"ridge","name":"Besseggen"}') AS props, TRUE AS should_pass -- Named ridge
+UNION ALL
+SELECT 4174 AS id, tags_of('{"natural":"saddle","name":"Bandet"}') AS props, TRUE AS should_pass -- Named saddle
+UNION ALL
+SELECT 4175 AS id, tags_of('{"natural":"hill","name":"Box Hill"}') AS props, TRUE AS should_pass -- Named hill
+UNION ALL
+SELECT 4176 AS id, tags_of('{"natural":"strait","name":"Drøbaksundet"}') AS props, TRUE AS should_pass -- Named strait
+UNION ALL
+SELECT 4177 AS id, tags_of('{"natural":"archipelago","name":"Lofoten"}') AS props, TRUE AS should_pass -- Named archipelago
+UNION ALL
+SELECT 4178 AS id, tags_of('{"natural":"reef","name":"Great Barrier Reef"}') AS props, TRUE AS should_pass -- Named reef
+UNION ALL
+SELECT 4179 AS id, tags_of('{"natural":"ridge"}') AS props, FALSE AS should_pass -- Unnamed ridge
+UNION ALL
+SELECT 4180 AS id, tags_of('{"natural":"strait"}') AS props, FALSE AS should_pass -- Unnamed strait
 UNION ALL
 SELECT 418 AS id, tags_of('{"historic":"monument"}') AS props, FALSE AS should_pass -- Unnamed monument
 UNION ALL

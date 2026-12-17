@@ -322,8 +322,9 @@ COALESCE(
             OR (
                 props['natural'] IS NOT NULL
                 AND list_contains([
-                    'peak', 'volcano', 'water', 'spring', 'hot_spring', 'geyser',
-                    'cave_entrance', 'beach', 'cliff', 'bay', 'cape', 'peninsula',
+                    'peak', 'mountain_range', 'ridge', 'saddle', 'hill', 'volcano',
+                    'water', 'spring', 'hot_spring', 'geyser',
+                    'cave_entrance', 'beach', 'cliff', 'bay', 'strait', 'cape', 'peninsula', 'archipelago', 'reef',
                     'valley', 'gorge', 'glacier', 'waterfall', 'rock', 'stone', 'bare_rock',
                     'sinkhole', 'dune', 'desert', 'wood', 'tree'
                 ], props['natural'])
